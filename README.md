@@ -41,18 +41,18 @@ Skills reference each other and build on shared context. The `ai-context` skill 
 <!-- SKILLS:START -->
 | Skill | Description |
 |-------|-------------|
-| [ai-context](skills/ai-context/) | Foundation skill. Use when the user wants to create or update their AI program context document. Also use when starting any AI enablement work and no context document exists yet. |
-| [ai-tool-deployment](skills/ai-tool-deployment/) | When the user wants to deploy, manage, or govern AI tools across the organisation. Use when the user says "roll out AI to more teams," "manage our AI licences," or "create an AI rollout plan." |
-| [prompt-library](skills/prompt-library/) | When the user wants to design, write, test, version, or organise prompt templates and system instructions. Use when the user says "write a prompt for," "build a prompt template," or "create a system prompt." |
-| [ai-skill-builder](skills/ai-skill-builder/) | When the user wants to build a custom AI skill, custom GPT, lightweight agent, or embed AI into a specific workflow. Use when the user says "build an agent for" or "automate this workflow with AI." |
-| [enterprise-ai-integration](skills/enterprise-ai-integration/) | When the user wants to connect AI tools to enterprise systems via APIs or MCP. Use when the user says "connect AI to Salesforce," "set up MCP," or "give the AI access to our data." |
-| [ai-governance](skills/ai-governance/) | When the user wants to govern AI deployment, register AI tools or use cases, manage the AI lifecycle, ensure compliance, or apply enterprise guardrails. |
-| [ai-evaluation](skills/ai-evaluation/) | When the user wants to evaluate AI output quality, test for hallucinations, run accuracy checks, or establish testing practices before broader rollout. |
-| [workforce-enablement](skills/workforce-enablement/) | When the user wants to train, coach, or upskill colleagues on AI tools. Use when the user says "run an AI workshop," "train the team on AI," or "build AI fluency." |
-| [use-case-discovery](skills/use-case-discovery/) | When the user wants to find, evaluate, or prioritise AI use cases across the business. Use when the user says "where should we use AI" or "identify AI opportunities." |
-| [responsible-ai](skills/responsible-ai/) | When the user wants to build a culture of responsible AI use or help colleagues critically evaluate AI outputs. Use when the user says "responsible AI," "AI limitations," or "human oversight." |
-| [ai-adoption-metrics](skills/ai-adoption-metrics/) | When the user wants to measure, track, or report on AI adoption and business impact. Use when the user says "how do we measure AI adoption," "track AI usage," or "demonstrate AI ROI." |
-| [ai-knowledge-base](skills/ai-knowledge-base/) | When the user wants to build, structure, or maintain an internal AI knowledge base. Use when the user says "document our AI tools," "internal AI wiki," or "make our prompts discoverable." |
+| [ai-adoption-metrics](skills/ai-adoption-metrics/) | When the user wants to measure, track, or report on AI adoption and business impact. Use when the user says "how do we... |
+| [ai-context](skills/ai-context/) | Foundation skill. Use when the user wants to create or update their AI program context document. Also use when starting... |
+| [ai-evaluation](skills/ai-evaluation/) | When the user wants to evaluate AI output quality, test for hallucinations, run accuracy checks, establish testing... |
+| [ai-governance](skills/ai-governance/) | When the user wants to govern AI deployment, register AI tools or use cases, manage the AI lifecycle, ensure... |
+| [ai-knowledge-base](skills/ai-knowledge-base/) | When the user wants to build, structure, or maintain an internal AI knowledge base. Use when the user says "document... |
+| [ai-skill-builder](skills/ai-skill-builder/) | When the user wants to build a custom AI skill, custom GPT, lightweight agent, or embed AI into a specific workflow.... |
+| [ai-tool-deployment](skills/ai-tool-deployment/) | When the user wants to deploy, manage, or govern AI tools across the organisation. Use when the user says "roll out AI... |
+| [enterprise-ai-integration](skills/enterprise-ai-integration/) | When the user wants to connect AI tools to enterprise systems via APIs or MCP (Model Context Protocol). Use when the... |
+| [prompt-library](skills/prompt-library/) | When the user wants to design, write, test, version, or organise prompt templates and system instructions. Use when the... |
+| [responsible-ai](skills/responsible-ai/) | When the user wants to build a culture of responsible AI use, help colleagues critically evaluate AI outputs,... |
+| [use-case-discovery](skills/use-case-discovery/) | When the user wants to find, evaluate, or prioritise AI use cases across the business. Use when the user says "where... |
+| [workforce-enablement](skills/workforce-enablement/) | When the user wants to train, coach, or upskill colleagues on AI tools. Use when the user says "run an AI workshop,"... |
 <!-- SKILLS:END -->
 
 ## Installation
