@@ -6,7 +6,7 @@ Guidelines for AI agents working in this repository.
 
 This repository contains **Agent Skills** for AI agents following the [Agent Skills specification](https://agentskills.io/specification.md). Skills install to `.agents/skills/` (the cross-agent standard).
 
-- **Name**: Project Manager Skills
+- **Name**: AI Enablement Skills
 - **GitHub**: [SofiaDT/projectmanagerskills](https://github.com/SofiaDT/projectmanagerskills)
 - **Creator**: Sofia Torchia
 - **License**: MIT
@@ -60,21 +60,21 @@ description: What this skill does and when to use it. Include trigger phrases.
 - No consecutive hyphens (`--`)
 - Must match parent directory name exactly
 
-**Valid**: `sprint-planning`, `risk-management`, `project-kickoff`
-**Invalid**: `Sprint-Planning`, `-planning`, `project--kickoff`
+**Valid**: `ai-governance`, `prompt-library`, `workforce-enablement`
+**Invalid**: `AI-Governance`, `-governance`, `prompt--library`
 
 ## Writing Style Guidelines
 
 - Keep `SKILL.md` under 500 lines
 - Direct and instructional tone
-- Second person ("You are an expert project manager")
-- Bold key terms, use tables for structured data (RACI, risk registers, etc.)
+- Second person ("You are an expert AI Enablement practitioner")
+- Bold key terms, use tables for structured data (risk registers, test cases, etc.)
 
 ## Git Workflow
 
 - New skills: `feature/skill-name`
 - Improvements: `fix/skill-name-description`
-- Commit style: `feat: add sprint-planning skill`
+- Commit style: `feat: add ai-governance skill`
 
 ## Checking for Updates
 

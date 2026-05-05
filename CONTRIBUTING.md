@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in contributing to Project Manager Skills! This guide will help you add new skills or improve existing ones.
+Thanks for your interest in contributing to AI Enablement Skills! This guide will help you add new skills or improve existing ones.
 
 ## Requesting a Skill
 
@@ -33,7 +33,7 @@ Optional frontmatter fields: `license` (default: MIT), `metadata` (author, versi
 
 ### 3. Follow the naming conventions
 
-- **Directory name**: lowercase, hyphens only (e.g., `sprint-planning`)
+- **Directory name**: lowercase, hyphens only (e.g., `ai-governance`)
 - **Name field**: must match directory name exactly
 - **Description**: 1-1024 characters, include trigger phrases
 
@@ -52,33 +52,42 @@ skills/your-skill-name/
 
 - Keep `SKILL.md` under 500 lines
 - Move detailed reference material to `references/`
+- Use second person: "You are an expert AI Enablement practitioner"
 - Include step-by-step instructions
-- Add examples of inputs and outputs
-- Cover common edge cases
+- Add tables for structured data (frameworks, checklists, registers)
+- Cover the most common edge cases
+
+### 6. Check for AI Context
+
+Every skill should begin by checking for `.agents/ai-context.md`:
+
+```markdown
+## Check for AI Context
+
+If `.agents/ai-context.md` exists, read it first.
+```
 
 ## Improving Existing Skills
 
-1. Read the existing skill thoroughly
-2. Test your changes locally with an AI agent
-3. Keep changes focused and minimal
-4. Update the version in metadata if making significant changes
+- Fix errors, outdated frameworks, or missing edge cases
+- Improve examples and templates
+- Add missing governance or responsible use considerations
+- Update version in frontmatter (`metadata.version`) and add a changelog entry
 
-## Submitting Your Contribution
+## Pull Request Guidelines
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-skill-name`)
-3. Make your changes
-4. Test locally with an AI agent
-5. Submit a pull request
+- Branch name: `feature/skill-name` (new) or `fix/skill-name-description` (improvement)
+- Commit style: `feat: add ai-governance skill` or `fix: prompt-library test protocol`
+- One skill per PR where possible
+- Include a brief description of what changed and why
 
-## Skill Quality Checklist
+## Skill Quality Bar
 
-- [ ] `name` matches directory name
-- [ ] `description` clearly explains when to use the skill
-- [ ] Instructions are clear and actionable
-- [ ] No sensitive data or credentials
-- [ ] Follows existing skill patterns in the repo
-
-## Questions?
-
-Open an issue if you have questions or need help with your contribution.
+Before submitting, verify:
+- [ ] YAML frontmatter is valid
+- [ ] `name` matches directory name exactly
+- [ ] `description` is clear, includes trigger phrases, under 1024 chars
+- [ ] Instructions are actionable and use second person
+- [ ] At least one output template or structured example included
+- [ ] Checked against data handling / responsible use considerations
+- [ ] `SKILL.md` is under 500 lines
